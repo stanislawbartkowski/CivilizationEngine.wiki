@@ -1,6 +1,6 @@
 # Action
-Select a figure to start. All next "move" actions are related to the figure started. The move the next figure, the currently touched figure must terminate the move.<br>
-If there is more than one figure standing at the square, then smaller number of figures can be moved. The figures untouched are ready for the next STARTMOVE action unless all figures are touched.
+Select a figure to start. All next "move" actions are related to the figure started. In order to move the next figure, the currently touched figure must terminate the move.<br>
+If there is more than one figure standing at the square, then a smaller number of figures can be moved. The figures untouched are ready for the next STARTMOVE action unless all figures are touched.
 # Format
 > executeCommand(token,"STARTCOMMAND",row,col,"{"numberofArmies" : <number>, "numberofScouts" : <number>}")<p>
 # Parameters
