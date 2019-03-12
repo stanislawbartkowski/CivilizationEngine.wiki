@@ -9,3 +9,11 @@ This action continues movement started by last STARTOFMOVE or terminates the mov
 > executeCommand(token,"MOVE",2,3,null)<br>
 # Itemize
 Only for MOVE.<br>
+{ p: {row:\<number\>,col:\<number\>}, moves[{row:\<number\>,col:\<number\> ...]}
+* p : current square
+* moves : list of possible target squares<br>
+
+Examples:<br>
+```JSON
+{ p : {row : 2,col : 1}, moves : [{ row : 2, col : 2}, {row : 2,col: 0}]}
+```
