@@ -8,7 +8,7 @@ Reveals the tile.
 # Usage example
 > executeCommand(token,"REVEALTILE",1,0,"Down")
 # Itemize
-List of tile can be 1 or 2. Two tiles to reveal if the figure is standing at the corner.<br>
+List of tiles can be of length 1 or 2. Two tiles to reveal if the figure is standing at the corner.<br>
 { p : {row : \<number\>,col : \<number\>, tiles : [{ p : { row : \<number\>,col : \<number\>,orientation : \<orientation\>} ....])<br>
 
 Example:<br>
