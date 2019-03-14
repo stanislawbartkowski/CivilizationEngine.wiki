@@ -13,7 +13,8 @@ This action continues movement started by last STARTOFMOVE or terminates the mov
 > executeCommand(token,"EXPLOREHUT",0,1,null)<br>
 # Itemize
 Only for MOVE AND EXPLOREHUT.<br>
-{ p: {row:\<number\>,col:\<number\>}, moves[{row:\<number\>,col:\<number\> ...]}
+{ p: {row:\<number\>,col:\<number\>}, moves[{row:\<number\>,col:\<number\> ...]}<br>
+
 { p: {row:\<number\>,col:\<number\>}, explore[{row:\<number\>,col:\<number\> ...]}
 * p : current square
 * moves : list of possible target squares<br>
