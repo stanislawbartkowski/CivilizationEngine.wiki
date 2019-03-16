@@ -1,5 +1,5 @@
 # Action
-By unit in the city
+Buy unit in the city
 # Format
 > executeCommand(token,"BUYINFANTRY",row,col,null)<br>
 > executeCommand(token,"BUYMOUNTED",row,col,null)<br>
