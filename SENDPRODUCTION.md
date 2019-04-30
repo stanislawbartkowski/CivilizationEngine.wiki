@@ -5,6 +5,11 @@ This command sends production from tile to the city
 # Parameters
 * row,col : the square where the city or capital is standing
 * jsparam : scout square coordinates to be utilized for city production
+
+# Usage example
+> executeCommand("secret token","SENDPRODUCTION",2,2,"{"row" : 5, "col" : 3})<br>
+
+Send production from square (5,3) to city/capital (2,2)
 # Itemize
 List of pairs, city and scout. City, where production can be sent and the position of the scout to be utilized.
 
