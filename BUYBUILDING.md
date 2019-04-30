@@ -1,0 +1,40 @@
+# Action
+This action buys building for the city
+# Format
+> executeCommand(token,"BUYBUILIGING",row,col, { "row" : row, "col" : col, "building" : \<building name\>})<br>
+
+# Parameters:
+ * row,col : a city where the building specified by command name is to be bought
+ * param : 
+   * row,col : a square at the outskirt of the city where the bulding is to be built
+   * building : the building name
+
+Remark: The same command is used to build a new building on an empty square and as a replacement of the existing building. For replacement, the previous building is removed and new is nailed down. Also for a limited (starred) building. The previously limited building is removed regardless of where it is standing and a new building is put.
+
+# Usage example:
+> executeCommand("BUYBUILDING",0,4,{{"p":{"row":1,"col":4},"building":"Temple"})
+
+A temple is to be built in the city (0,4) on the square (1,4)
+
+# Itemize
+Returns a list of cities and list of buildings possible to buy and build on the outskirts of a particular city.
+<br>
+For every building, there is a list of buildings to be pulled down if a new building is put there. The list could contain 1 (for replacement) or 2 elements. The second case is for "limited" building marked with star sign. In order to build the next limited building, the previous one should be removed.
+```
+[{"p":{"row":1,"col":5},
+  "list":[
+      {"p":{"row":0,"col":4},"building":"Market","list":[]},
+      {"p":{"row":0,"col":4},"building":"Temple","list":[]},
+      {"p":{"row":2,"col":4},"building":"Market","list":[]},
+      {"p":{"row":2,"col":4},"building":"Temple","list":[]},
+      {"p":{"row":2,"col":6},"building":"Market","list":[]},
+      {"p":{"row":2,"col":6},"building":"Temple","list":[]},
+      {"p":{"row":1,"col":4},"building":"Market","list":[]},
+      {"p":{"row":1,"col":4},"building":"Temple","list":[]},
+      {"p":{"row":1,"col":6},"building":"Market","list":[]},
+      {"p":{"row":1,"col":6},"building":"Temple","list":[]}
+    ]
+ }
+ ]
+```
+
