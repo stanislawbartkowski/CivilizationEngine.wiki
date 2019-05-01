@@ -5,7 +5,7 @@ Spend trade to increase the city production
 
 # Parameters:
  * row,col : a city where the production is to be boosted
- * param : the size of production in the city to increase, the trade will be calculated and deducted automatically.
+ * param : the volume of production in the city to increase, the trade will be calculated and deducted automatically.
 
 
 # Usage example:
