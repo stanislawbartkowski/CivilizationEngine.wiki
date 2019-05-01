@@ -5,13 +5,13 @@ Spend trade to increase the city production
 
 # Parameters:
  * row,col : a city where the production is to be boosted
- * param : the number of trade to spend, the relevant production increase is calculated and increased automatically
+ * param : the size of production in the city to increase, the trade will be calculated and deducted automatically.
 
 
 # Usage example:
-> executeCommand("SPENDTRADE",2,2,3)
+> executeCommand("SPENDTRADE",2,2,1)
 
-3 trade points are to be spent. The production in the city is increased by 1.
+The production will be increased by 1. The trade will be reduced by 3 or 2 if America.
 
 # Itemize
 
