@@ -1,17 +1,20 @@
 # Action
 Discard one culture card because the hand is at capacity
 # Format
-> executeCommand(token,"DISCARDCARD",-1,-1,[{"row":row,"col":col}])
+> executeCommand(token,"DISCARDCARD",-1,-1,\<name of the card\>)
+
+# Usage example
+> executeCommand(token,"DISCARDCARD",-1,-1,"Defection")
 
 # Parameters:
-* list, additional parameter: list of supporting scouts. If no scout is supporting, an empty list should be passed.
+* name of the card: the card to be discarded
 
 # Itemize
 
-Return list of cities accompanied by a list of scout ready to send the culture to the city.
+Return list of cards available.
 
 Example
 ```
-[{"p":{"row":1,"col":1},"list":[]}]
+[ "DutyandHonor", "BarbarianEncampment", "Defection" ]
 ```
-City (1,1) can devout itself to culture. No scout can support.
+The hand size is 2 and one of the three cards presented should be dropped.
