@@ -13,14 +13,16 @@ This action buys the building or wonder for the city
 Remark: The same command is used to build a new building on an empty square and as a replacement of the existing building. For replacement, the previous building is removed and new is nailed down. Also for a limited (starred) building. The previously limited building is removed regardless of where it is standing and a new building is put.
 
 # Usage example:
-> executeCommand("BUYBUILDING",0,4,{{"p":{"row":1,"col":4},"building":"Temple"})
-
+> executeCommand("BUYBUILDING",0,4,{{"p":{"row":1,"col":4},"building":"Temple"})<br>
 A temple is to be built in the city (0,4) on the square (1,4)
 
+> executeCommand("BUYWONDER",0,4,{{"p":{"row":1,"col":4},"wonder":"TheColossus"})<br>
+The Collosus wonder is going to be built
+
 # Itemize
-Returns a list of cities and list of buildings possible to buy and build on the outskirts of a particular city.
+Returns a list of cities and list of buildings/wonder possible to buy and build on the outskirts of a particular city.
 <br>
-For every building, there is a list of buildings to be pulled down if a new building is put there. The list could contain 1 (for replacement) or 2 elements. The second case is for "limited" building marked with star sign. In order to build the next limited building, the previous one should be removed.
+For every building, there is a list of buildings to be pulled down if a new building is to be put there. The list could contain 1 (for replacement) or 2 elements. The second case is for "limited" building marked with star sign. In order to build the next limited building, the previous one should be removed.
 ```
 [{"p":{"row":1,"col":5},
   "list":[
