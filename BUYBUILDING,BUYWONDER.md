@@ -1,12 +1,13 @@
 # Action
-This action buys building for the city
+This action buys the building or wonder for the city
 # Format
 > executeCommand(token,"BUYBUILIGING",row,col, { "row" : row, "col" : col, "building" : \<building name\>})<br>
+> executeCommand(token,"BUYWONDER",row,col, { "row" : row, "col" : col, "wonder" : \<wonder name\>})<br>
 
 # Parameters:
- * row,col : a city where the building specified by command name is to be bought
+ * row,col : a city where the building or wonder specified by command name is to be bought
  * param : 
-   * row,col : a square at the outskirt of the city where the bulding is to be built
+   * row,col : a square at the outskirt of the city where the building or wonder is to be put up.
    * building : the building name
 
 Remark: The same command is used to build a new building on an empty square and as a replacement of the existing building. For replacement, the previous building is removed and new is nailed down. Also for a limited (starred) building. The previously limited building is removed regardless of where it is standing and a new building is put.
