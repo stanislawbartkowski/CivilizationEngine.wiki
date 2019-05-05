@@ -1,8 +1,9 @@
 # Action
-This action buys the building or wonder for the city
+This action buys the building or wonder for the city. GREATPERSONPUT action drop a great person on the board.
 # Format
 > executeCommand(token,"BUYBUILIGING",row,col, { "row" : row, "col" : col, "building" : \<building name\>})<br>
 > executeCommand(token,"BUYWONDER",row,col, { "row" : row, "col" : col, "wonder" : \<wonder name\>})<br>
+> executeCommand(token,"GREATPERSONPUT",row,col, { "row" : row, "col" : col, "wonder" : \<wonder name\>})<br>
 
 # Parameters:
  * row,col : a city where the building or wonder specified by command name is to be bought
