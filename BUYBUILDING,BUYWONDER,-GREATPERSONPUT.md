@@ -3,13 +3,16 @@ This action buys the building or wonder for the city. GREATPERSONPUT action drop
 # Format
 > executeCommand(token,"BUYBUILIGING",row,col, { "row" : row, "col" : col, "building" : \<building name\>})<br>
 > executeCommand(token,"BUYWONDER",row,col, { "row" : row, "col" : col, "wonder" : \<wonder name\>})<br>
-> executeCommand(token,"GREATPERSONPUT",row,col, { "row" : row, "col" : col, "wonder" : \<wonder name\>})<br>
+> executeCommand(token,"GREATPERSONPUT",row,col, { "row" : row, "col" : col, "greatperson" : \<greatperson name\>})<br>
 
 # Parameters:
  * row,col : a city where the building or wonder specified by command name is to be bought
  * param : 
    * row,col : a square at the outskirt of the city where the building or wonder is to be put up.
    * building : the building name
+   * greatperson : the greate person name
+   * wonder : the wonder name
+
 
 Remark: The same command is used to build a new building on an empty square and as a replacement of the existing building. For replacement, the previous building is removed and new is nailed down. Also for a limited (starred) building. The previously limited building is removed regardless of where it is standing and a new building is put.
 
@@ -19,6 +22,9 @@ A temple is to be built in the city (0,4) on the square (1,4)
 
 > executeCommand("BUYWONDER",0,4,{{"p":{"row":1,"col":4},"wonder":"TheColossus"})<br>
 The Collosus wonder is going to be built
+
+> executeCommand("GREATPERSONPUT",0,4,{{"p":{"row":1,"col":4},"wonder":"AlanTuring"})<br>
+The AlanTuring greatperson will be dropped on the board at the square specified.
 
 # Itemize
 Returns a list of cities and list of buildings/wonder possible to buy and build on the outskirts of a particular city.
