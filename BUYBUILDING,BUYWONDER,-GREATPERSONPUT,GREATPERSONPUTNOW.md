@@ -1,9 +1,10 @@
 # Action
-This action buys the building or wonder for the city. GREATPERSONPUT action drop a great person on the board.
+This action buys the building or wonder for the city. GREATPERSONPUT and GREATPERSONPUTNOW action drop a great person on the board. GREATPERSONPUTNOW action is invoked immediately after receiving greatperson. It is accompanied by a separate GREATPERSONPUTNOWRESIGN, keep great person on hold.
 # Format
 > executeCommand(token,"BUYBUILIGING",row,col, { "row" : row, "col" : col, "building" : \<building name\>})<br>
 > executeCommand(token,"BUYWONDER",row,col, { "row" : row, "col" : col, "wonder" : \<wonder name\>})<br>
 > executeCommand(token,"GREATPERSONPUT",row,col, { "row" : row, "col" : col, "greatperson" : \<greatperson name\>})<br>
+> executeCommand(token,"GREATPERSONPUTNOW",row,col, { "row" : row, "col" : col, "greatperson" : \<greatperson name\>})<br>
 
 # Parameters:
  * row,col : a city where the building or wonder specified by command name is to be bought
