@@ -1,5 +1,5 @@
 # Action
-Use "currency action" - activate Currency technology. Spend Incense to gain 3 culture tokens.
+Use "currency action" - activate Currency technology. Spend Incense and gain 3 culture tokens.
 # Format
 > executeCommand(token,"CURRENCYACTION",-1,-1, {"hv" : Hut/Village/empty, "resource" : "Incense"})<br>
 
