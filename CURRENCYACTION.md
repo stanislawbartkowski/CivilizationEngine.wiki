@@ -7,7 +7,7 @@ Use "currency action" - activate Currency technology. Spend Incense to gain 3 cu
   * "hv" 
     * "Village" : Incense token hidden under Village
     * "Hut" : Incense token hidden under Hit
-    * null : Resource Incense token
+    * null : Market Incense token
   * resource : "Incense"
 
 # Usage example
