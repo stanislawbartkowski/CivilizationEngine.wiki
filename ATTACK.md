@@ -13,3 +13,11 @@ Attack an army or village at the square (4.0)
 
 # Itemize
 
+```JSON
+{
+  'p' : { 'row' : row, 'col' : row },
+  'attack' : [{'row' : row, 'col' : row}]
+}
+```
+ * p : the position of the attacking army
+ * attack : list of adjacent squares where attack can be conducted
