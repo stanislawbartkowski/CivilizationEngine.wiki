@@ -21,7 +21,8 @@ The battle format:
  * attacker': the attacker army
  * defender: the defender army
 <br>
-Army description<br>
+Army description, attacker and defender<br>
+
 ```
 {
   'combatbonus' : int,
@@ -36,3 +37,15 @@ Army description<br>
   'civ' : text
 }
 ```
+ * combatbonus: starting combat bonus
+ * front: list of units fighting now, standing in the front row
+ * waiting: list of standing units waiting for their turn
+ * killedunits: list of killed units
+ * canuseiron: if true then PLAYUNITIRON is possible
+ * you: player is attacker or defender. If 'bothsides', 'you' is true for 'attacker' and 'defender'
+ * turn: if true then the player, attacker or defender is expected to play the unit
+ * points: winning points at this moment of the battle
+ * saveunit : if the player can resurrect one killed unit after the battle, Spain civilization
+ * civ: attacker or defender civilization. If the village is defending, the attacker civilization
+
+  
