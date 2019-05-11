@@ -1,11 +1,10 @@
 # Action
-Devout city to culture. City can be helped by scout standing on the squAre having culture resource token.
+Devout city to culture. A city can be helped by scout standing on the squAre having culture resource token.
 # Format
-> executeCommand(token,"DEVOUTTOCULTURE",row,col,[{"row":row,"col":col}])
+> executeCommand(token,"ATTACK",row,col,null)
 
 # Parameters:
-* row,col : city to be devoted to culture
-* list, additional parameter: list of supporting scouts. If no scout is supporting, an empty list should be passed.
+* row,col: a square where defending army or village is standing
 
 # Itemize
 
