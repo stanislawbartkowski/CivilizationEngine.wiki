@@ -42,10 +42,20 @@ Army description, attacker and defender<br>
  * waiting: list of standing units waiting for their turn
  * killedunits: list of killed units
  * canuseiron: if true then PLAYUNITIRON is possible
- * you: player is attacker or defender. If 'bothsides', 'you' is true for 'attacker' and 'defender'
+ * you: the player is attacker or defender. If 'bothsides', 'you' is true for 'attacker' and 'defender'
  * turn: if true then the player, attacker or defender is expected to play the unit
  * points: winning points at this moment of the battle
- * saveunit : if the player can resurrect one killed unit after the battle, Spain civilization
+ * saveunit: if the player can resurrect one killed unit after the battle, Spain civilization
  * civ: attacker or defender civilization. If the village is defending, the attacker civilization
 
+# Format
+> executeCommand(token,"PLAYUNIT",indexfrom, indexto,null)
+
+# Parameters
+ * indexfrom : the position of the unit on "waiting" line
+ * indexto: position on "fighting" line where a unit is played to
+
+# Usage example
+> executeCommand("secret token",0,0,null)<br>
+Waiting unit from position 0 is moving to position 0 in the fighting line.
   
