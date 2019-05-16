@@ -57,5 +57,6 @@ Army description, attacker and defender<br>
 
 # Usage example
 > executeCommand("secret token",0,0,null)<br>
+
 Waiting unit from position 0 is moving to position 0 in the fighting line.
   
