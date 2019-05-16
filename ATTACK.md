@@ -3,7 +3,7 @@ Attack opponent or village and start the battle.
 # Format
 > executeCommand(token,"ATTACK",row,col,null)
 
-# Parameters:
+# Parameters
 * row, col: square where defending village or army is standing
 
 # Usage example
