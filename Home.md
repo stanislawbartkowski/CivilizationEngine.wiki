@@ -20,6 +20,7 @@ Welcome to the CivilizationEngine wiki! This wiki describes different formats to
 
 ## Battle
 ### Format
+```
 {
 'endofbattle' : boolean,
 'attackerwinner, : boolean,
@@ -36,8 +37,13 @@ Welcome to the CivilizationEngine wiki! This wiki describes different formats to
  * bothsides : is true only if training game and village is attacked. The player should play both sided during the battle.
  * attacker': the attacker army
  * defender: the defender army
+ * winnerloot: set if "endofbattle". List of possible loots the winner is authorized to steal.
 <br>
+```
+
 ###  Army description, attacker and defender<br>
+
+```
 {
   'combatbonus' : int,
   'front': list of units fighting
@@ -61,3 +67,40 @@ Welcome to the CivilizationEngine wiki! This wiki describes different formats to
  * points: winning points at this moment of the battle
  * saveunit: if the player can resurrect one killed unit after the battle, Spain civilization
  * civ: attacker or defender civilization. If the village is defending, the attacker civilization
+### Winner loot
+```
+{
+ 'loot' : int
+ list : list of loots
+}
+```
+ * loot : integer, number of loots the winner can take
+ * list : list of possible loots
+
+Example: <br>
+```
+{ 
+  'loot': 1, 
+  'list': 
+  [
+    {'name': 'trade', 'loot': 1, 'tech': None, 'resource': None, 'level': None, 'coinsheet': None}, 
+    {'name': 'hut', 'loot': 1, 'tech': None, 'resource': None, 'level': None, 'coinsheet': None}
+  ]
+}
+```
+
+## Loot
+```
+{
+  'name' : name of the loot
+  'loot' : cost of this loot, 1 or 2
+  'tech' : if not None then the tech name to steal
+  'resource' : if not None then the resource name to steal
+  'level' : int
+  'coinsheet' : int
+}
+```
+Example:<br>
+```
+{'name': 'trade', 'loot': 1, 'tech': None, 'resource': None, 'level': None, 'coinsheet': None}
+```
