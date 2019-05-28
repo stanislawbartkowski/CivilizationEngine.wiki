@@ -5,7 +5,7 @@ The action does not require any parameter, it cancels the suspended opponent act
 LETSUSPENDEDGO action allows the opponent to implement the action, the opponent is not notified that anything has happened.
 # Format
 > executeCommand(token,"WRITINGACTION",-1,-1,null)<br>
-> executeCommand(token,"LETSUSPENDGO",-1,-1,null)<br>
+> executeCommand(token,"LETSUSPENDEDGO",-1,-1,null)<br>
 # Usage example
 > executeCommand(token,"WRITINGACTION",-1,-1,null)<br>
 
