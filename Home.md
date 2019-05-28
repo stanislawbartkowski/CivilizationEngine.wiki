@@ -142,4 +142,4 @@ Example:
    ]
 } 
 ```
-The opponent civilization "China" is going to play city action BUYMOUNTED, the action is suspended and waiting for the player decision. The player can use technology "Writing" and spend "Spy" resource to cancel the action.
+The opponent civilization "China" is going to play city action BUYMOUNTED, the action is suspended and waiting for the player decision. The player can use technology "Writing" and spend "Spy" resource to cancel the action. If the player decides to do nothing, should issue LETSUSPENDGO command and the opponent action is implemented as if nothing has happened.
