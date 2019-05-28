@@ -1,23 +1,10 @@
 # Action
-WRITINGACTION allows nulling the opponent city action.
+WRITINGACTION allows nulling the opponent city action. The action can be issued only in "suspend" mode.<br>
+https://github.com/stanislawbartkowski/CivilizationEngine/wiki#suspend<br>
+The action does not require any parameter, it cancels the suspended opponent action and automatically spends "Spy" token. 
 # Format
-> executeCommand(token,"ATTACK",row,col,null)
-
-# Parameters
-* row, col: square where defending village or army is standing
+> executeCommand(token,"WRITINGACTION",-1,-1,null)
 
 # Usage example
-> executeCommand(token,"ATTACK",4,0,null)<br>
+> executeCommand(token,"WRITINGACTION",-1,-1,null)<br>
 
-Attack an army or village at the square (4.0)
-
-# Itemize
-
-```
-{
-  'p' : { 'row' : row, 'col' : row },
-  'attack' : [{'row' : row, 'col' : row}]
-}
-```
- * p : the position of the attacking army
- * attack : list of adjacent squares where attack can be conducted
