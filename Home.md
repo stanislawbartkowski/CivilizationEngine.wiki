@@ -104,3 +104,42 @@ Example:<br>
 ```
 {'name': 'trade', 'loot': 1, 'tech': None, 'resource': None, 'level': None, 'coinsheet': None}
 ```
+## SUSPEND
+"Suspend" attribute allows annulling opponent action if the player has resources and technology at hand. For instance: "Writing" technology and "Spy" token.<br>
+If annulling is possible then "suspend" attribute is None and the player has the option: "Do nothing" or cancel the opponent action.
+Format
+```
+{
+"command": the opponent command exposed for annulling.
+"list": list of player action to use to cancel.
+}
+```
+"Command" format
+```
+{
+ "command" : the opponent command name
+ "civ" : the opponent civilization name
+ "p" : the point here opponent city action is supposed to be conducted
+ "param" : addtional parameter for command
+}
+```
+"List" format 
+```
+[ {
+ "command" : the player command to cancel
+ "civ" : the player civilization
+ "param" : additional parameter, for instance: the resource token
+}]
+```
+Example:
+```
+{
+"suspend" :
+   "command" :
+     { 'command': 'BUYMOUNTED', 'civ': 'China', 'p': {'row': 2, 'col': 2}, 'param': None }
+   "list" : [
+     {'civ': 'Rome', 'command': 'WRITINGACTION', 'param': 'Spy'} 
+   ]
+} 
+```
+The opponent civilization "China" is going to play city action BUYMOUNTED, the action is suspended and waiting for the plaeyr decision. The player can use technology "Writing" and spend "Spy" resource to cancel the action.
