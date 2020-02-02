@@ -4,9 +4,9 @@ Welcome to the CivilizationEngine wiki! This wiki describes different formats to
 * Parameters
   * token : Returned by REGISTERGAME
   * action : Command to execute: SETCAPITAL, SETSITY, SPENDPRODUCTION
-  * row,col : Square position identyfying the object. Depends on the action. For instance: SETCITY - square where city is supposed to be built
+  * row,col : Square position identifying the object. Depends on the action. For instance: SETCITY - the square where the city is supposed to be built
   * jsparam : Additional parameter in JSON format. Depends on the action. <br>For instance: STARTMODE - figures or armies to move.<br> Null if parameter is not required.
-* Result: if null then command executed succesfully. If not null, the command failed and the result contains failure description
+* Result: if null then command executed successfully. If not null, the command failed and the result contains failure description
 * Usage example: executeCommand("secret token","SETCITY",2,2,null)
 * Description: Executes command and moves the game from one state to another. After success call getData(GETBOARDGAME) to receive current game state. 
 
@@ -14,7 +14,7 @@ Welcome to the CivilizationEngine wiki! This wiki describes different formats to
 * Parameters: token and command name
 * Returns: List of possible parameters for the command. The content depends on a particular command
 * Usage example: val l : String = itemizeCommand("secret token","SETCAPITAL")
-* Description: Returns more detailed information. For instance: if the command is SETCAPITAL the command will return a list of all points where the capital can be built. Can be used by user interface to customize screen.
+* Description: Returns more detailed information. For instance: if the command is SETCAPITAL the command will return a list of all points where the capital can be built. Can be used by the user interface to customize screen.
 
 # Common formats
 
@@ -34,7 +34,7 @@ Welcome to the CivilizationEngine wiki! This wiki describes different formats to
     * 'true' - the battled is completed and the game is waiting for ENDOFBATTLE command.
     * 'false' - the battle is going on
  * attackerwinner : has meaning only if 'endofbattle' is true. The battle result. If false the defender won
- * bothsides : is true only if training game and village is attacked. The player should play both sided during the battle.
+ * bothsides : is true only if training game and village is attacked. The player should play both sides during the battle.
  * attacker': the attacker army
  * defender: the defender army
  * winnerloot: set if "endofbattle". List of possible loots the winner is authorized to steal.
