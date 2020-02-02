@@ -1,5 +1,5 @@
 # Action
-Attack opponent or village and start the battle.
+Attack an opponent or village and start the battle.
 # Format
 > executeCommand(token,"ATTACK",row,col,null)
 
@@ -13,7 +13,7 @@ Attack an army or village at the square (4.0)
 
 # Itemize
 
-```
+```JSON
 {
   'p' : { 'row' : row, 'col' : row },
   'attack' : [{'row' : row, 'col' : row}]
