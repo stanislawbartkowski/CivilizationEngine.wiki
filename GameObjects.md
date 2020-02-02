@@ -16,4 +16,4 @@
 * tech Initial technology
 * gover Initial governance
 * desc Text description
-* ni 
+* ni : if not null, not implemented
