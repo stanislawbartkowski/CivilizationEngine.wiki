@@ -5,10 +5,10 @@ Welcome to the CivilizationEngine wiki! This wiki describes different formats to
   * token : Returned by REGISTERGAME
   * action : Command to execute: SETCAPITAL, SETSITY, SPENDPRODUCTION
   * row,col : Square position identyfying the object. Depends on the action. For instance: SETCITY - square where city is supposed to be built
-  * jsparam : Additional parameter in JSON format. Depends on the action. For instance: STARTMODE - fugures or armies to move moved. Null if parameter is not required.
+  * jsparam : Additional parameter in JSON format. Depends on the action. <br>For instance: STARTMODE - figures or armies to move.<br> Null if parameter is not required.
 * Result: if null then command executed succesfully. If not null, the command failed and the result contains failure description
 * Usage example: executeCommand("secret token","SETCITY",2,2,null)
-* Description: Executes command and moves game from one state to another. After success call getData(GETBOARDGAME) to receive current game state. 
+* Description: Executes command and moves the game from one state to another. After success call getData(GETBOARDGAME) to receive current game state. 
 
 ## itemizeCommand(token,command)
 * Parameters: token and command name
