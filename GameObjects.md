@@ -13,13 +13,13 @@ Contains different data describing the board and civilizations objects.
  cards:
  journal:
 ```
-* civ List of civilizations [Description](https://github.com/stanislawbartkowski/CivilizationEngine/wiki/GameObjects#civilization-description)
-* tech List of technologies
-* wonders List of wonders of the world
-* buildings List of buildings
-* greatpersontype List of types of great persons
-* cards List of culture cards
-* journal List of possible entries in the game journal
+* *civ* List of civilizations [Description](https://github.com/stanislawbartkowski/CivilizationEngine/wiki/GameObjects#civilization-description)
+* *tech* List of technologies
+* *wonders* List of wonders of the world
+* *buildings* List of buildings
+* *greatpersontype* List of types of great persons
+* *cards* List of culture cards
+* *journal* List of possible entries in the game journal
 
 ## Civilization description
 ### Example
