@@ -1,4 +1,26 @@
 # Different game formats
+
+# Resource description
+Contains different data describing the board and civilizations objects.
+```
+ civ: 
+ tech:
+ wonders:
+ buildings:
+ culturetrack:
+ greatpersontype:
+ greatperson:
+ cards:
+ journal:
+```
+* civ List of civilizations
+* tech List of technologies
+* wonders List of wonders of the world
+* buildings List of buildings
+* greatpersontype List of types of great persons
+* cards List of culture cards
+* journal List of possible entries in the game journal
+
 ## Civilization description
 ### Example
 ```JSON
