@@ -13,7 +13,7 @@ Contains different data describing the board and civilizations objects.
  cards:
  journal:
 ```
-* civ List of civilizations
+* civ List of civilizations 
 * tech List of technologies
 * wonders List of wonders of the world
 * buildings List of buildings
