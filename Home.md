@@ -143,3 +143,19 @@ Example:
 } 
 ```
 The opponent civilization "China" is going to play city action BUYMOUNTED, the action is suspended and waiting for the player decision. The player can use technology "Writing" and spend "Spy" resource to cancel the action. If the player decides to do nothing, should issue LETSUSPENDGO command and the opponent action is implemented as if nothing has happened.
+## Main Board
+* map *current board*
+   * matrix : array[array[8 * squares]]
+* game *current state of the game*
+* units *list of units to buy*
+* killedunis *list of units already killed*
+* resource *list of resources on the market*
+* hutvillagesused *list of hut/villages spent already*
+* you *your deck*
+* others *list of decks of other players*
+* wonders *list of currently available wonders*
+* battle *if not null, the battle is currently on the way*
+* buildings *list of buildings on the market*
+* cultureused *list of culture cards alredy spent*
+* endofgame *if not null, end if completed already*
+   
