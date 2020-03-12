@@ -154,7 +154,7 @@ The opponent civilization "China" is going to play city action BUYMOUNTED, the a
 * you *your deck*
 * others *list of decks of other players*
 * wonders *list of currently available wonders*
-* battle *if not null, the battle is currently on the way*
+* battle BATTLE format *if not null, the battle is currently on the way*
 * buildings *list of buildings on the market*
 * cultureused *list of culture cards alredy spent*
 * endofgame *if not null, end if completed already*
