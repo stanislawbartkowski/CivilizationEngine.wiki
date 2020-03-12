@@ -154,8 +154,26 @@ The opponent civilization "China" is going to play city action BUYMOUNTED, the a
 * you *your deck*
 * others *list of decks of other players*
 * wonders *list of currently available wonders*
-* battle BATTLE format *if not null, the battle is currently on the way*
+* battle **BATTLE** *if not null, the battle is currently on the way*
 * buildings *list of buildings on the market*
 * cultureused *list of culture cards alredy spent*
 * endofgame *if not null, end if completed already*
-   
+## Square
+* revealed: true/false *The square is already revealed or still hidden*
+* terrain: "Mountain|" *Terrain*
+* trade: /number/ *Current trade from this square *
+* production: /number/ *Current production from the square*
+* resource: |Culture|null *Square resource*
+* capciv: /civname/|null *if not null starting tile of the civilization*
+* civ: /civname/|null *if not null, civilization is possesing this square*
+* city: /city type|null *if nut null, city built here*
+* defence: /number/ *defence factor of the city*
+* numberofArmies: /number/ *number of armies here*
+* numberofScouts: /number/ *number of scouts here*
+* tile: /name/ *tile id*
+* hv: |hut|village|null *if not null, hut or village here*
+* building: |building name|null *if not null, building is bought here*
+* wonder: |wonder name|null *if not null, wonder is bought here*
+* culture: number *number of culture here*
+* greatperson: /great person name/|null *if not null, great person is here*
+* greatpersontype: /great person type/|null *great person type here*
