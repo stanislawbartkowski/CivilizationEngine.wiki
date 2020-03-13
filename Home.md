@@ -173,13 +173,13 @@ The opponent civilization "China" is going to play city action BUYMOUNTED, the a
 ## Square
 * revealed : true/false 
     * The square is already revealed or still hidden
-* terrain: "Mountain|" 
+* terrain: "Mountain|Grassland" 
     * Terrain
 * trade: /number/ 
     * Current trade from this square 
 * production: /number/ 
     * Current production from the square
-* resource: |Culture|null 
+* resource: |Culture|Wheat|null 
      * Square resource
 * capciv: /civname/|null 
      * if not null starting tile of the civilization
