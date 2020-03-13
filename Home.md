@@ -207,3 +207,25 @@ The opponent civilization "China" is going to play city action BUYMOUNTED, the a
      * if not null, great person is here
 * greatpersontype: /great person type/|null 
      * great person type here
+```JSON
+{
+      "revealed" : true,
+      "terrain" : "Grassland",
+      "trade" : 0,
+      "production" : 0,
+      "resource" : "Wheat",
+      "capciv" : "China",
+      "civ" : null,
+      "city" : null,
+      "defence" : 0,
+      "numberofArmies" : -1,
+      "numberofScouts" : -1,
+      "tile" : "RTILECHINA.json",
+      "hv" : null,
+      "building" : null,
+      "wonder" : null,
+      "culture" : 0,
+      "greatperson" : null,
+      "greatpersontype" : null
+    }
+```
