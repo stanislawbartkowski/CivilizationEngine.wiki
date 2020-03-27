@@ -173,7 +173,7 @@ The opponent civilization "China" is going to play city action BUYMOUNTED, the a
 ## Square
 * revealed : true/false 
     * The square is already revealed or still hidden
-* terrain: "Mountain|Grassland" 
+* terrain: "Mountain|Grassland|Forest|Desert|Water " 
     * Terrain
 * trade: /number/ 
     * Current trade from this square 
