@@ -179,7 +179,7 @@ The opponent civilization "China" is going to play city action BUYMOUNTED, the a
     * Current trade from this square 
 * production: /number/ 
     * Current production from the square
-* resource: |Culture|Wheat|null 
+* resource: |Culture|Wheat|Coin|Silk|Incense|Iron|null 
      * Square resource
 * capciv: /civname/|null 
      * if not null starting tile of the civilization
