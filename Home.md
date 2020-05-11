@@ -147,7 +147,7 @@ The opponent civilization "China" is going to play city action BUYMOUNTED, the a
 * map *current board*
     *matrix : array[array[8 * squares]]
 * game 
-    * current state of the game
+    * current state of the game*
 * units 
     * list of units to buy
 * killedunis 
@@ -170,6 +170,23 @@ The opponent civilization "China" is going to play city action BUYMOUNTED, the a
      * list of culture cards already spent
 * endofgame 
      * if not null, game is completed already
+### Game
+*game* currren state of game
+ * active: String 
+   * Active civilization
+ * phase : String 
+   * Game phase
+ * roundno : number
+   * Game round number starting from 0
+```JSON
+{
+  game: {
+    active: "China",
+    phase: "StartOfTurn",
+    roundno: 0,
+  }
+}
+```
 ## Square
 * revealed : true/false 
     * The square is already revealed or still hidden
