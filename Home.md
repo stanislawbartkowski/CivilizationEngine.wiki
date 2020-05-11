@@ -171,14 +171,14 @@ The opponent civilization "China" is going to play city action BUYMOUNTED, the a
 * endofgame 
      * if not null, game is completed already
 ### Game
-*game* currren state of game
+*game* current state of game
  * active: String 
    * Active civilization
  * phase : String 
    * Game phase
  * roundno : number
    * Game round number starting from 0
-```JSON
+```
 {
   game: {
     active: "China",
