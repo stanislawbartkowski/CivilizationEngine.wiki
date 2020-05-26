@@ -256,32 +256,32 @@ The opponent civilization "China" is going to play city action BUYMOUNTED, the a
 * trade /number/
   * current trade
 * commands /list/
- * list of currently available commands
+  * list of currently available commands
 * citylimit /number/
- * maximum number of cities to build
+  * maximum number of cities to build
 * armies limit /number/
- * maximum number of armiers allowed
+  * maximum number of armiers allowed
 * scoutslimit /number/
- * maximum number of scouts allowed
+  * maximum number of scouts allowed
 * tradeforprod /number/
- * multiplier while selling trade for production
+  * multiplier while selling trade for production
 * units /list/
- * list of units
+  * list of units
 * resources /list/
- * list of resources 
+  * list of resources 
 * hutvillages /list/
- * list of taken hut and villages
+  * list of taken hut and villages
 * coins /number/
- * number of coins
+  * number of coins
 * combatbonus /number/
- * current combat bonus
+  * current combat bonus
 * cultureprogress /number/
- * place on the culture progress ladder
+  * place on the culture progress ladder
 * handsize /number/
- * size of combat hand
+  * size of combat hand
 * travelspeed /number/
- * armies or scouts travel speed
+  * armies or scouts travel speed
 * stacklimit /number/
- * maximum number of armies and scouts on the square
+  * maximum number of armies and scouts on the square
 * cultureresource /map/
 * suspended
