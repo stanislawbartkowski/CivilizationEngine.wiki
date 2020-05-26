@@ -147,7 +147,7 @@ The opponent civilization "China" is going to play city action BUYMOUNTED, the a
 * map *current board*
     *matrix : array[array[8 * squares]]
 * game 
-    * current state of the game*
+    * current state of the game
 * units 
     * list of units to buy
 * killedunis 
@@ -246,3 +246,42 @@ The opponent civilization "China" is going to play city action BUYMOUNTED, the a
       "greatpersontype" : null
     }
 ```
+## Player view (you)
+* tech /list/
+  * list of acquired technologies
+* gover /string/
+  * current government
+* civ /string/
+  * player civilization
+* trade /number/
+  * current trade
+* commands /list/
+ * list of currently available commands
+* citylimit /number/
+ * maximum number of cities to build
+* armies limit /number/
+ * maximum number of armiers allowed
+* scoutslimit /number/
+ * maximum number of scouts allowed
+* tradeforprod /number/
+ * multiplier while selling trade for production
+* units /list/
+ * list of units
+* resources /list/
+ * list of resources 
+* hutvillages /list/
+ * list of taken hut and villages
+* coins /number/
+ * number of coins
+* combatbonus /number/
+ * current combat bonus
+* cultureprogress /number/
+ * place on the culture progress ladder
+* handsize /number/
+ * size of combat hand
+* travelspeed /number/
+ * armies or scouts travel speed
+* stacklimit /number/
+ * maximum number of armies and scouts on the square
+* cultureresource /map/
+* suspended
