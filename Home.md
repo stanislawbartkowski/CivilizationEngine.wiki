@@ -289,7 +289,7 @@ The opponent civilization "China" is going to play city action BUYMOUNTED, the a
 * name : string
    * Infantry,Mounted,Artillery,Aircraft
 * strength : array
-   Four elements array of number, strength of the unit at the appropriate level
+   * Four elements array of number, strength of the unit at the appropriate level
 ```JSON
 {
   "name": "Artillery",
