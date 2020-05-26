@@ -285,3 +285,14 @@ The opponent civilization "China" is going to play city action BUYMOUNTED, the a
   * maximum number of armies and scouts on the square
 * cultureresource /map/
 * suspended
+## Unit description
+* name : string
+   * Infantry,Mounted,Artillery,Aircraft
+* strength : array
+   Four elements array of number, strength of the unit at the appropriate level
+```JSON
+{
+  "name": "Artillery",
+  "strength": [2,3, 4, 5]
+}
+```
