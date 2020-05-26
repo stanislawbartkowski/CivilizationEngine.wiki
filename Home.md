@@ -259,7 +259,7 @@ The opponent civilization "China" is going to play city action BUYMOUNTED, the a
   * list of currently available commands
 * citylimit /number/
   * maximum number of cities to build
-* armies limit /number/
+* armieslimit /number/
   * maximum number of armiers allowed
 * scoutslimit /number/
   * maximum number of scouts allowed
