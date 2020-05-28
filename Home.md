@@ -271,7 +271,7 @@ The opponent civilization "China" is going to play city action BUYMOUNTED, the a
   * list /list/
     * list of units and 
 * resources /list/
-  * list of resources 
+  * list of resources taken
 * hutvillages /list/
   * list of taken hut and villages
 * coins /number/
@@ -301,7 +301,8 @@ The opponent civilization "China" is going to play city action BUYMOUNTED, the a
           "num": 1,
           "militarystrength": 0
         },
-        {
+ 
+       {
           "name": "Mounted",
           "num": 1,
           "militarystrength": 0
@@ -322,4 +323,44 @@ The opponent civilization "China" is going to play city action BUYMOUNTED, the a
   "name": "Artillery",
   "strength": [2,3, 4, 5]
 }
+```
+## List of resource
+List of resources
+ * resource : resource name
+ * num : number of resources
+```JSON
+  "resources": [
+      {
+        "resource": "Incense",
+        "num": 0
+      },
+      {
+        "resource": "Spy",
+        "num": 0
+      },
+      {
+        "resource": "Coin",
+        "num": 0
+      },
+      {
+        "resource": "Culture",
+        "num": 0
+      },
+      {
+        "resource": "Silk",
+        "num": 0
+      },
+      {
+        "resource": "Iron",
+        "num": 0
+      },
+      {
+        "resource": "Uranium",
+        "num": 0
+      },
+      {
+        "resource": "Wheat",
+        "num": 0
+      }
+    ],
 ```
