@@ -266,8 +266,8 @@ The opponent civilization "China" is going to play city action BUYMOUNTED, the a
 * tradeforprod /number/
   * multiplier while selling trade for production
 * units /list/
-  * military strength /list/
-    * number of unit in army branch and strength level
+  * units /list/
+    * number of unit in army branch and military strength level
   * list /list/
     * list of units and 
 * resources /list/
