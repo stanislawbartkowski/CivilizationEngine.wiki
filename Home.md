@@ -266,7 +266,10 @@ The opponent civilization "China" is going to play city action BUYMOUNTED, the a
 * tradeforprod /number/
   * multiplier while selling trade for production
 * units /list/
-  * list of units
+  * military strength /list/
+    * number of unit in army branch and strength level
+  * list /list/
+    * list of units and 
 * resources /list/
   * list of resources 
 * hutvillages /list/
@@ -285,6 +288,30 @@ The opponent civilization "China" is going to play city action BUYMOUNTED, the a
   * maximum number of armies and scouts on the square
 * cultureresource /map/
 * suspended
+## Military strength
+```JSON
+"units": [
+        {
+          "name": "Artillery",
+          "num": 1,
+          "militarystrength": 0
+        },
+        {
+          "name": "Infantry",
+          "num": 1,
+          "militarystrength": 0
+        },
+        {
+          "name": "Mounted",
+          "num": 1,
+          "militarystrength": 0
+        },
+        {
+          "name": "Aircraft",
+          "num": 0,
+          "militarystrength": 0
+        }
+```
 ## Unit description
 * name : string
    * Infantry,Mounted,Artillery,Aircraft
